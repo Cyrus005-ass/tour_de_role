@@ -1,0 +1,21 @@
+body { background:#0e2a2b; color:#f2f6f4; font-family:'Bricolage Grotesque', system-ui, sans-serif; min-height:100vh; }
+button:focus-visible { outline:3px solid #ffd23f; outline-offset:3px; }
+
+.pointer { width:0; height:0; border-left:16px solid transparent; border-right:16px solid transparent; border-top:32px solid #ffd23f; filter:drop-shadow(0 4px 4px rgba(0,0,0,.4)); z-index:2; }
+
+.play-btn { display:inline-flex; align-items:center; gap:.6rem; padding:.9rem 2.6rem; border-radius:999px; background:#ffd23f; color:#0e2a2b; font-weight:800; font-size:1.35rem; box-shadow:0 6px 0 #b8941a; transition:transform .1s, box-shadow .1s; }
+.play-btn:hover:not(:disabled) { transform:translateY(-1px); }
+.play-btn:active:not(:disabled) { transform:translateY(5px); box-shadow:0 1px 0 #b8941a; }
+.play-btn:disabled { opacity:.45; cursor:not-allowed; }
+
+.ghost-btn { padding:.6rem 1.2rem; border-radius:999px; border:2px solid #2b5a58; color:#dbe9e5; font-weight:700; }
+.ghost-btn:hover { background:#17403f; }
+
+.chip { padding:.3rem .7rem; border-radius:999px; font-weight:700; font-size:.85rem; color:#0e2a2b; }
+.chip.leaving { animation:leave .45s ease-in forwards; }
+@keyframes leave { to { opacity:0; transform:scale(.6); } }
+
+.pop { animation:pop .35s ease-out; }
+@keyframes pop { from { transform:scale(.92); opacity:0 } to { transform:scale(1); opacity:1 } }
+
+@media (prefers-reduced-motion: reduce) { .pop, .chip.leaving { animation:none } }

@@ -1,0 +1,6 @@
+Roulette des équipes – Hackathon ABIFA
+1. Décompressez le dossier.
+2. Ouvrez index.html dans un navigateur (Chrome, Edge, Firefox).
+   Une connexion internet est nécessaire (Tailwind CSS et la police sont chargés par CDN).
+3. Appuyez sur Play. À chaque nouveau Play, l'équipe précédente disparaît de la roulette.
+Pour changer les équipes : modifiez les listes TEAMS et COLORS en haut de script.js.
